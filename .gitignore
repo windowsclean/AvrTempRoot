@@ -1,0 +1,16 @@
+# Local build outputs and downloaded dependencies
+dist/
+build/
+deps/
+work/
+keystore/
+*.keystore
+*.jks
+*.idsig
+.gradle/
+local.properties
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
